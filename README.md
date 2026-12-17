@@ -3,7 +3,9 @@
 <p align="center"><img src="docs/ECHO2.png" alt="R2S-Bench construction and the two stages of ECHO" width="100%"></p>
 
 Code and benchmark for the paper *ECHO: Revealing Review-to-Submission Linkage in Anonymous Peer Review*
-by Rong Wang and Mulong Luo (Florida State University). Paper: https://arxiv.org/abs/2610.27044
+by Rong Wang and Mulong Luo (Florida State University).
+
+[Project page](https://kaimu11111.github.io/ECHO/) · [Paper](https://arxiv.org/abs/2610.27044)
 
 * **R2S-Bench** – 298 instances. Each pairs one sanitized anonymous review with a candidate set of submissions
   from the same research area (median 414) and one ground-truth submission written by the reviewer.
